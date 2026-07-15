@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript DOM Masterclass</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Hero -->
+
+    <header>
+      <h1>JavaScript DOM Masterclass</h1>
+
+      <p>Learn the Document Object Model through live examples.</p>
+    </header>
+
+    <!-- Navigation -->
+
+    <nav>
+      <a href="#dom">DOM</a>
+
+      <a href="#selectors">Selectors</a>
+
+      <a href="#text">Text</a>
+
+      <a href="#styles">Styles</a>
+
+      <a href="#classes">Classes</a>
+
+      <a href="#attributes">Attributes</a>
+
+      <a href="#elements">Elements</a>
+
+      <a href="#events">Events</a>
+    </nav>
+
+    <!-- ============================ -->
+
+    <!-- Understanding DOM -->
+
+    <!-- ============================ -->
+
+    <section id="dom">
+      <h2>Chapter 1 : Understanding the DOM</h2>
+
+      <div class="card">
+        <h3>DOM Tree</h3>
+
+        <pre>
+Document
+    │
+   html
+    │
+   body
+ ├──── h1
+ ├──── p
+ └──── button
+            </pre
+        >
+      </div>
+
+      <div class="card">
+        <h3>Window vs Document</h3>
+
+        <table>
+          <tr>
+            <th>Window</th>
+
+            <th>Document</th>
+          </tr>
+
+          <tr>
+            <td>Represents Browser</td>
+
+            <td>Represents Webpage</td>
+          </tr>
+
+          <tr>
+            <td>window.alert()</td>
+
+            <td>document.getElementById()</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============================ -->
+
+    <!-- Selectors -->
+
+    <!-- ============================ -->
+
+    <section id="selectors">
+      <h2>Chapter 2 : DOM Selectors</h2>
+
+      <h3 id="heading">Hello Students</h3>
+
+      <p class="demo">Paragraph One</p>
+
+      <p class="demo">Paragraph Two</p>
+
+      <p class="demo">Paragraph Three</p>
+
+      <div class="button-group">
+        <button id="idBtn">getElementById()</button>
+
+        <button id="queryBtn">querySelector()</button>
+
+        <button id="queryAllBtn">querySelectorAll()</button>
+
+        <button id="classBtn">getElementsByClassName()</button>
+      </div>
+
+      <div id="selectorOutput" class="output"></div>
+    </section>
+
+    <!-- ============================ -->
+
+    <!-- Text Manipulation -->
+
+    <!-- ============================ -->
+
+    <section id="text">
+      <h2>Text Manipulation</h2>
+
+      <h3 id="textHeading">Welcome Students</h3>
+
+      <div class="button-group">
+        <button id="innerTextBtn">innerText</button>
+
+        <button id="innerHTMLBtn">innerHTML</button>
+
+        <button id="textContentBtn">textContent</button>
+      </div>
+    </section>
+
+    <!-- ============================ -->
+
+    <!-- Style -->
+
+    <!-- ============================ -->
+
+    <section id="styles">
+      <h2>Style Manipulation</h2>
+
+      <div id="styleBox">I can change my style!</div>
+
+      <div class="button-group">
+        <button id="colorBtn">Change Color</button>
+
+        <button id="bgBtn">Background</button>
+
+        <button id="sizeBtn">Font Size</button>
+
+        <button id="hideBtn">Hide</button>
+
+        <button id="showBtn">Show</button>
+      </div>
+    </section>
+
+    <!-- ============================ -->
+
+    <!-- Classes -->
+
+    <!-- ============================ -->
+
+    <section id="classes">
+      <h2>Working with Classes</h2>
+
+      <div id="card">Click the buttons below</div>
+
+      <div class="button-group">
+        <button id="addClassBtn">Add Class</button>
+
+        <button id="removeClassBtn">Remove Class</button>
+
+        <button id="toggleClassBtn">Toggle Class</button>
+
+        <button id="containsBtn">Contains?</button>
+      </div>
+
+      <div id="classOutput" class="output"></div>
+    </section>
+
+    <!-- ============================ -->
+
+    <!-- Attributes -->
+
+    <!-- ============================ -->
+
+    <section id="attributes">
+      <h2>Working with Attributes</h2>
+
+      <img id="image" src="https://picsum.photos/250" alt="Random Image" />
+
+      <div class="button-group">
+        <button id="getAttrBtn">Get src</button>
+
+        <button id="setAttrBtn">Set Width</button>
+
+        <button id="removeAttrBtn">Remove Width</button>
+
+        <button id="changeImageBtn">Change Image</button>
+      </div>
+
+      <div id="attributeOutput" class="output"></div>
+    </section>
+
+    <!-- ============================ -->
+
+    <!-- Elements -->
+
+    <!-- ============================ -->
+
+    <section id="elements">
+      <h2>Create & Remove Elements</h2>
+
+      <ul id="fruitList">
+        <li>Apple</li>
+
+        <li>Banana</li>
+      </ul>
+
+      <div class="button-group">
+        <button id="appendBtn">Append</button>
+
+        <button id="prependBtn">Prepend</button>
+
+        <button id="removeBtn">Remove Last</button>
+
+        <button id="replaceBtn">Replace First</button>
+      </div>
+    </section>
+
+    <!-- ============================ -->
+
+    <!-- Events -->
+
+    <!-- ============================ -->
+
+    <section id="events">
+      <h2>DOM Events</h2>
+
+      <button id="eventBtn">Click Me</button>
+
+      <button id="dblBtn">Double Click</button>
+
+      <br /><br />
+
+      <input type="text" id="name" placeholder="Type something..." />
+
+      <h3>Event Output</h3>
+
+      <div id="eventOutput" class="output">Waiting for an event...</div>
+    </section>
+
+    <!-- ============================ -->
+
+    <!-- Cheat Sheet -->
+
+    <!-- ============================ -->
+
+    <section>
+      <h2>DOM Cheat Sheet</h2>
+      <table>
+        <tr>
+          <th>Concept</th>
+          <th>Method</th>
+        </tr>
+
+        <tr>
+          <td>Select by ID</td>
+          <td>getElementById()</td>
+        </tr>
+
+        <tr>
+          <td>Select First</td>
+          <td>querySelector()</td>
+        </tr>
+
+        <tr>
+          <td>Select Multiple</td>
+          <td>querySelectorAll()</td>
+        </tr>
+
+        <tr>
+          <td>Change Text</td>
+          <td>innerText</td>
+        </tr>
+
+        <tr>
+          <td>Change HTML</td>
+          <td>innerHTML</td>
+        </tr>
+
+        <tr>
+          <td>Create Element</td>
+          <td>createElement()</td>
+        </tr>
+
+        <tr>
+          <td>Add Element</td>
+          <td>append()</td>
+        </tr>
+
+        <tr>
+          <td>Remove Element</td>
+          <td>remove()</td>
+        </tr>
+
+        <tr>
+          <td>Events</td>
+          <td>addEventListener()</td>
+        </tr>
+      </table>
+    </section>
+
+    <footer>
+      <h3>JavaScript DOM Masterclass</h3>
+      <p>Learn by doing • Practice every concept • Build projects</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

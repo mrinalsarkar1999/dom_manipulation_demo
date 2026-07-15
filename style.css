@@ -1,0 +1,395 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* ===========================
+   RESET
+=========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f5f7fb;
+  color: #333;
+  line-height: 1.7;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+header h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+header p {
+  font-size: 20px;
+  opacity: 0.95;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+nav {
+  position: sticky;
+  top: 0;
+  background: white;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  z-index: 1000;
+}
+
+nav a {
+  text-decoration: none;
+  color: #4f46e5;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #7c3aed;
+}
+
+/* ===========================
+   SECTIONS
+=========================== */
+
+section {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 15px;
+  padding: 35px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+  color: #4f46e5;
+  margin-bottom: 25px;
+  border-left: 6px solid #4f46e5;
+  padding-left: 15px;
+}
+
+section h3 {
+  margin-bottom: 15px;
+}
+
+/* ===========================
+   CARDS
+=========================== */
+
+.card {
+  background: #eef2ff;
+  border-left: 5px solid #4f46e5;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.card pre {
+  margin-top: 15px;
+  background: #1f2937;
+  color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  overflow: auto;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 22px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #7c3aed;
+  transform: translateY(-2px);
+}
+
+/* ===========================
+   OUTPUT BOXES
+=========================== */
+
+.output {
+  margin-top: 20px;
+  background: #f9fafb;
+  border: 2px dashed #c7d2fe;
+  padding: 20px;
+  min-height: 60px;
+  border-radius: 10px;
+}
+
+/* ===========================
+   SELECTOR DEMO
+=========================== */
+
+.demo {
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  background: #f1f5f9;
+}
+
+.highlight {
+  background: #fde68a !important;
+  color: #111;
+}
+
+/* ===========================
+   TEXT DEMO
+=========================== */
+
+#textHeading {
+  font-size: 32px;
+  margin: 25px 0;
+  transition: 0.4s;
+}
+
+/* ===========================
+   STYLE DEMO
+=========================== */
+
+#styleBox {
+  margin-top: 20px;
+  padding: 30px;
+  background: #e0e7ff;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 24px;
+  transition: 0.4s;
+}
+
+/* ===========================
+   CLASS DEMO
+=========================== */
+
+#card {
+  margin: 20px auto;
+  max-width: 350px;
+  padding: 35px;
+  background: #ddd;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  transition: 0.4s;
+}
+
+.active {
+  background: #10b981 !important;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* ===========================
+   IMAGE
+=========================== */
+
+img {
+  display: block;
+  margin: 20px auto;
+  border-radius: 12px;
+  max-width: 100%;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ===========================
+   LIST
+=========================== */
+
+ul {
+  margin: 20px 0;
+  padding-left: 25px;
+}
+
+li {
+  margin: 12px 0;
+  font-size: 18px;
+}
+
+/* ===========================
+   INPUT
+=========================== */
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+  font-size: 16px;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4f46e5;
+}
+
+/* ===========================
+   TABLE
+=========================== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background: #4f46e5;
+  color: white;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 14px;
+  text-align: left;
+}
+
+tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+/* ===========================
+   CODE
+=========================== */
+
+code {
+  background: #eef2ff;
+  color: #4f46e5;
+  padding: 3px 6px;
+  border-radius: 5px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer {
+  margin-top: 50px;
+  background: #111827;
+  color: white;
+  text-align: center;
+  padding: 35px;
+}
+
+footer h3 {
+  margin-bottom: 10px;
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4f46e5;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #eee;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 900px) {
+  header h1 {
+    font-size: 36px;
+  }
+
+  section {
+    width: 95%;
+    padding: 25px;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  #card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 45px 20px;
+  }
+
+  header h1 {
+    font-size: 30px;
+  }
+
+  header p {
+    font-size: 16px;
+  }
+
+  nav {
+    gap: 10px;
+    font-size: 14px;
+  }
+
+  section h2 {
+    font-size: 24px;
+  }
+
+  #styleBox {
+    font-size: 18px;
+  }
+
+  #textHeading {
+    font-size: 24px;
+  }
+}
